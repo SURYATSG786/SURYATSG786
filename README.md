@@ -22,7 +22,7 @@
 
 <img src="./assets/h-01.svg" width="100%" alt="About me"/>
 
-I'm a Computer Science Engineering student (**9.06/10 CGPA**) at **Easwari Engineering College**, also pursuing a **BS in Data Science and Applications at IIT Madras**. I build **AI-powered, full-stack products**, from data pipelines and APIs to blockchain-backed systems, then dig into every line until I can defend it in an interview.
+I'm a Computer Science Engineering student (**9.06/10 CGPA**) at **Easwari Engineering College**, also pursuing a **BS in Data Science and Applications at IIT Madras**. I build **AI-powered, full-stack products**, from data pipelines and APIs to blockchain-backed systems intrewsted in learning new things.
 
 > 🏆 **Top 5% nationwide** in NPTEL *Blockchain and Its Applications* (IIT Kharagpur) · 🧪 **5 NPTEL Elite certificates** · 💼 **5 internships** incl. the completed Infosys Springboard AI internship · 🏅 **Winner — Build Fast with AI: AI Build Challenge 2026**
 
@@ -32,7 +32,7 @@ I'm a Computer Science Engineering student (**9.06/10 CGPA**) at **Easwari Engin
 
 <div align="center">
 
-| 🎯 Role I'm targeting | 🧠 Core strengths | 🛠️ I ship with | 📍 Status |
+| 🎯 Role I'm Intrested | 🧠 Core strengths | 🛠️ I ship with | 📍 Status |
 |:---:|:---:|:---:|:---:|
 | **AI Engineer · Data Analyst · Full Stack · Product Developer** | Blockchain · REST APIs · AI pipelines | Python · Java · FastAPI · React | **Open to internships** |
 
@@ -67,7 +67,7 @@ Declared **Winner** at the AI Build Challenge 2026 organized by **Build Fast wit
 ### ✅ Completed — Infosys Springboard AI Internship 7.0 (B1)
 **Jun 29 – Aug 31, 2026 · Certificate issued 7 Oct 2026**
 
-Completed the *AI-Based Development of an Intelligent Literacy Assistance Platform for Neo-Learners* internship, delivering **LiteraAI (Akshar)**: a Flask/SQLite platform with **AI voice assessment** across **6 regional Indian languages**.
+Completed the *AI-Based Development of an Intelligent Literacy Assistance Platform for Neo-Learners* internship, delivering LiteraAI RedBird: a Flask/SQLite platform with **AI voice assessment** across **6 regional Indian languages**.
 
 `Flask` `SQLite` `Python` `Multilingual NLP` `Voice Assessment`
 
