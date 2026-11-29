@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,30&height=120&section=header&animation=fadeIn" width="100%" alt=""/>
-
 <img src="./assets/profile-hero-banner.svg" width="100%" alt="Surya T — AI Engineer, Data Analyst, Full Stack Developer, Product Developer"/>
 
 <p>
